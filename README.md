@@ -10,7 +10,7 @@ python hello.py            # Hello, World!
 python hello.py Ada        # Hello, Ada!
 ```
 
-## How versioning works
+## How versioning workss
 
 | Step | Rule |
 |---|---|
