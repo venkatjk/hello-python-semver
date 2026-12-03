@@ -1,8 +1,7 @@
 # hello-python-semver
 
 A hello-world Python app that shows automatic semantic versioning in GitHub Actions.
-It follows the same idea as the Jenkins `ppc.Jenkinsfile` setup, with two differences:
-the bump type comes from commit messages, and the CHANGELOG is enforced.
+The bump type comes from commit messages, and the CHANGELOG is enforced.
 
 ## Run it
 
